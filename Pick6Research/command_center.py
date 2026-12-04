@@ -18,6 +18,68 @@ def theme():
     .hero p {color:#a8bbcf;margin:0;}
     .rankcard {background:#142033;border:1px solid #293b50;border-radius:12px;padding:14px;margin-bottom:8px;}
     .rankcard strong {color:#f1f5f9;} .rankcard small {color:#a8bbcf;}
+    
+    /* High contrast cloud dashboard fix */
+    .stApp {
+        color: #f1f5f9 !important;
+    }
+
+    .stApp h1, .stApp h2, .stApp h3,
+    .stApp h4, .stApp p, .stApp label,
+    .stApp li {
+        color: #f1f5f9 !important;
+    }
+
+    [data-testid="stMarkdownContainer"] {
+        color: #f1f5f9 !important;
+    }
+
+    [data-testid="stCaptionContainer"],
+    [data-testid="stCaptionContainer"] p {
+        color: #b8c9df !important;
+    }
+
+    [data-testid="stMetricLabel"] p {
+        color: #e2e8f0 !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        color: #38bdf8 !important;
+    }
+
+    [data-testid="stSidebar"] label,
+    [data-testid="stSidebar"] p,
+    [data-testid="stSidebar"] span {
+        color: #f1f5f9 !important;
+    }
+
+    .stTabs [data-baseweb="tab"] {
+        color: #e2e8f0 !important;
+        background: #192b42 !important;
+    }
+
+    .stTabs [aria-selected="true"] {
+        background: #164e63 !important;
+        color: #67e8f9 !important;
+    }
+
+    [data-testid="stHeader"] {
+        background: #0b101a !important;
+    }
+
+    [data-testid="stFileUploaderDropzone"] {
+        background: #162338 !important;
+        border: 1px solid #38bdf8 !important;
+    }
+
+    .hero h1 {
+        color: #ffffff !important;
+    }
+
+    .hero p {
+        color: #b8c9df !important;
+    }
+
     </style>''',unsafe_allow_html=True)
     st.markdown('<div class="hero"><small>NBA / RESEARCH TERMINAL / V18</small><h1>Pick6 Intelligence</h1><p>Elite Research Command Center • Historical research & live game monitoring</p></div>',unsafe_allow_html=True)
 
