@@ -1,0 +1,3 @@
+V17 — Pick6 Intelligence
+Visual upgrade based on V16. Dark theme, optional 30-second ESPN scoreboard, database metrics, ranked cards and historical trend with prop-line overlay. Existing V16 tools retained. Rankings are historical comparisons, not calibrated predictions. No new predictive engine, player photos, or automatic accuracy tracking in this release.
+Close old app, back up old folder, copy new application files (including .streamlit) into existing folder to retain CSV data. Run Start.bat. Tesseract remains required for screenshot recognition. Live network and Windows clipboard not tested here.

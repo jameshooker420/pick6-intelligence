@@ -1,0 +1,14 @@
+streamlit
+nba_api
+pandas
+numpy
+
+requests
+pdfplumber
+tzdata
+streamlit>=1.37
+
+openpyxl>=3.1
+
+pytesseract
+Pillow
